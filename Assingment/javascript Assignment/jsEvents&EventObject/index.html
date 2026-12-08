@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- 1st assignmet -->
+    <h1>RICR Student Interaction Panel</h1>
+
+    <p>Welcome to RICR Student Interaction Panel.</p>
+
+    
+    <button onclick="showWelcome()">Show Welcome Message</button>
+
+    <br><br>
+
+    
+    <button onclick="showReminder()">Show Course Reminder</button>
+
+    <h3>How It Works:</h3>
+
+    <p>
+        When we click a button, the onclick event calls the
+        JavaScript function connected to that button.
+        The function then displays a message using an alert box.
+    </p>
+
+
+    <hr><hr>
+    <!-- second assignment   -->
+
+    <h1>Explore RICR Courses</h1>
+
+    <h3>Available Courses:</h3>
+
+    
+    <p id="course1"
+       onmouseover="showMessage()"
+       onmouseout="restoreMessage()">
+       Java Programming
+    </p>
+
+   
+    <p id="course2" ondblclick="showCourse()">
+        Web Development
+    </p>
+
+   
+    <p>Python Programming</p>
+
+    <h3>How Mouse Events Work:</h3>
+
+    <p>
+        1. onmouseover: This event occurs when the mouse pointer
+        moves over an element.
+    </p>
+
+    <p>
+        2. onmouseout: This event occurs when the mouse pointer
+        moves away from an element.
+    </p>
+
+    <p>
+        3. ondblclick: This event occurs when an element is
+        double-clicked using the mouse.
+    </p>
+
+    
+   
+  
+    <script src="onclick&MouseEvents.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Docker vs Kubernetes Reel</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+
+  /* 9:16 Reel Container */
+  .reel-container {
+    width: 360px;
+    height: 640px;
+    background: linear-gradient(145deg, #1e293b, #0f172a);
+    border: 2px solid #334155;
+    border-radius: 20px;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  }
+
+  .title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #38bdf8;
+    opacity: 0;
+    animation: fadeDown 0.8s ease forwards;
+  }
+
+  .columns {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .header-box {
+    padding: 14px 8px;
+    border-radius: 12px;
+    text-align: center;
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  .docker-header {
+    background: rgba(14, 165, 233, 0.15);
+    border: 1.5px solid #0ea5e9;
+    animation: popIn 0.7s ease 1.5s forwards;
+  }
+
+  .k8s-header {
+    background: rgba(139, 92, 246, 0.15);
+    border: 1.5px solid #8b5cf6;
+    animation: popIn 0.7s ease 10.5s forwards;
+  }
+
+  .header-box h2 {
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+
+  .docker-header h2 { color: #38bdf8; }
+  .k8s-header h2 { color: #a78bfa; }
+
+  .header-box p {
+    font-size: 13px;
+    color: #cbd5e1;
+  }
+
+  .card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 14px 8px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 500;
+    color: #e2e8f0;
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  /* Docker Cards Timing (3s to 9s) */
+  .d1 { animation: slideUp 0.6s ease 3.0s forwards; }
+  .d2 { animation: slideUp 0.6s ease 4.8s forwards; }
+  .d3 { animation: slideUp 0.6s ease 6.6s forwards; }
+  .d4 { animation: slideUp 0.6s ease 8.4s forwards; }
+
+  /* Kubernetes Cards Timing (12s to 18s) */
+  .k1 { animation: slideUp 0.6s ease 12.0s forwards; }
+  .k2 { animation: slideUp 0.6s ease 13.8s forwards; }
+  .k3 { animation: slideUp 0.6s ease 15.6s forwards; }
+  .k4 { animation: slideUp 0.6s ease 17.4s forwards; }
+
+  /* Footer Summary Timing (20s) */
+  .footer-box {
+    background: rgba(16, 185, 129, 0.15);
+    border: 1.5px solid #10b981;
+    border-radius: 14px;
+    padding: 16px 12px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: slideUp 0.8s ease 20.0s forwards;
+  }
+
+  .footer-box h3 {
+    font-size: 17px;
+    color: #34d399;
+    margin-bottom: 4px;
+  }
+
+  .footer-box p {
+    font-size: 14px;
+    color: #a7f3d0;
+  }
+
+  @keyframes fadeDown {
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes popIn {
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes slideUp {
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+
+<div class="reel-container">
+  <div class="title">Docker vs Kubernetes</div>
+
+  <div class="columns">
+    <!-- Docker Column -->
+    <div class="col">
+      <div class="header-box docker-header">
+        <h2>Docker</h2>
+        <p>Pack karta hai</p>
+      </div>
+      <div class="card d1">Container banata hai</div>
+      <div class="card d2">Tiffin box jaisa</div>
+      <div class="card d3">Chhote kaam ke liye</div>
+      <div class="card d4">Simple aur fast</div>
+    </div>
+
+    <!-- Kubernetes Column -->
+    <div class="col">
+      <div class="header-box k8s-header">
+        <h2>Kubernetes</h2>
+        <p>Manage karta hai</p>
+      </div>
+      <div class="card k1">Containers sambhalta</div>
+      <div class="card k2">Restaurant manager</div>
+      <div class="card k3">Auto scale + restart</div>
+      <div class="card k4">Bade systems ke liye</div>
+    </div>
+  </div>
+
+  <div class="footer-box">
+    <h3>Docker container banata hai</h3>
+    <p>Kubernetes unhe sambhalta hai</p>
+  </div>
+</div>
+
+</body>
+</html>
